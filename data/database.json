@@ -1,0 +1,354 @@
+{
+  "clinics": [
+    {
+      "id": "8aa2c611-0f67-4099-afb7-20a54193d467",
+      "name": "康美牙科诊所",
+      "contactPerson": "张医生",
+      "phone": "13800138001",
+      "address": "北京市朝阳区建国路88号",
+      "createdAt": "2026-06-20T16:41:31.714Z",
+      "updatedAt": "2026-06-20T16:41:31.714Z"
+    },
+    {
+      "id": "fb6e6025-1ca1-41aa-ae7e-0aa62c78aa91",
+      "name": "雅美口腔医院",
+      "contactPerson": "李护士",
+      "phone": "13800138002",
+      "address": "上海市浦东新区世纪大道100号",
+      "createdAt": "2026-06-20T16:41:31.714Z",
+      "updatedAt": "2026-06-20T16:41:31.714Z"
+    },
+    {
+      "id": "05ae87ac-46f1-40e4-aeb7-1712330b9535",
+      "name": "瑞齿口腔门诊部",
+      "contactPerson": "王主任",
+      "phone": "13800138003",
+      "address": "广州市天河区体育西路50号",
+      "createdAt": "2026-06-20T16:41:31.714Z",
+      "updatedAt": "2026-06-20T16:41:31.714Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "60bd7c17-7802-497b-9339-b77091ca2157",
+      "standardName": "光固化复合树脂",
+      "brand": "3M",
+      "spec": "A2 4g/支",
+      "category": "修复材料",
+      "unit": "支",
+      "aliases": "树脂,补牙树脂,3M树脂,A2",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "63b8a564-9ee3-4113-a9ae-3133e47ab1d2",
+      "standardName": "光固化复合树脂",
+      "brand": "3M",
+      "spec": "A3 4g/支",
+      "category": "修复材料",
+      "unit": "支",
+      "aliases": "树脂,补牙树脂,3M树脂,A3",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "6106da95-8307-4118-ab17-aeb16fc7ca0f",
+      "standardName": "光固化复合树脂",
+      "brand": "3M",
+      "spec": "A1 4g/支",
+      "category": "修复材料",
+      "unit": "支",
+      "aliases": "树脂,补牙树脂,3M树脂,A1",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "2cb38db4-f755-4d4e-83a2-9f23c5e3ff86",
+      "standardName": "光固化复合树脂",
+      "brand": "科尔",
+      "spec": "A2 4g/支",
+      "category": "修复材料",
+      "unit": "支",
+      "aliases": "科尔树脂,Kerr树脂,替代树脂",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "23d78601-3dd2-440e-a0eb-5b21b5ffbca5",
+      "standardName": "光固化复合树脂",
+      "brand": "义获嘉",
+      "spec": "A2 4g/支",
+      "category": "修复材料",
+      "unit": "支",
+      "aliases": "义获嘉树脂,替代树脂",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "ffad9968-7164-436a-b502-2617cbc027ef",
+      "standardName": "必兰麻麻醉针头",
+      "brand": "必兰",
+      "spec": "30G 0.3×21mm 100支/盒",
+      "category": "麻醉耗材",
+      "unit": "盒",
+      "aliases": "麻醉针,必兰针,30G针头,细针",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "ca130fdb-593c-4810-9629-a77c1aa31804",
+      "standardName": "必兰麻麻醉针头",
+      "brand": "必兰",
+      "spec": "27G 0.4×21mm 100支/盒",
+      "category": "麻醉耗材",
+      "unit": "盒",
+      "aliases": "麻醉针,必兰针,27G针头,粗针",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "0ff9b95b-8474-4c49-a442-bebb23468800",
+      "standardName": "斯康杜尼麻醉针头",
+      "brand": "斯康杜尼",
+      "spec": "30G 0.3×21mm 100支/盒",
+      "category": "麻醉耗材",
+      "unit": "盒",
+      "aliases": "麻醉针,斯康杜尼针,替代麻醉针",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "e8d4c3ea-5740-4a38-a669-f48fecfa10e1",
+      "standardName": "超声洁牙机工作尖",
+      "brand": "啄木鸟",
+      "spec": "G1 通用型",
+      "category": "牙周器械",
+      "unit": "支",
+      "aliases": "洁牙头,洗牙头,工作尖,G1尖",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "623bd128-b8be-4634-9403-26e0d36dd8dc",
+      "standardName": "超声洁牙机工作尖",
+      "brand": "啄木鸟",
+      "spec": "P1 牙周型",
+      "category": "牙周器械",
+      "unit": "支",
+      "aliases": "洁牙头,洗牙头,工作尖,P1尖",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "30a5b06b-7ddf-4e63-aa6a-dc0a39722013",
+      "standardName": "超声洁牙机工作尖",
+      "brand": "EMS",
+      "spec": "G1 通用型",
+      "category": "牙周器械",
+      "unit": "支",
+      "aliases": "洁牙头,洗牙头,EMS工作尖,替代洁牙头",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "26626387-abad-4e27-a3b8-0c235886d9aa",
+      "standardName": "一次性口腔检查盘",
+      "brand": "双河",
+      "spec": "标准型 200套/箱",
+      "category": "一次性耗材",
+      "unit": "套",
+      "aliases": "检查盘,口镜探针,口腔包",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "d1f7b657-0064-4aa3-968b-1067ace0982b",
+      "standardName": "牙科高速手机",
+      "brand": "NSK",
+      "spec": "Pana-Max2 标准头",
+      "category": "设备配件",
+      "unit": "支",
+      "aliases": "高速手机,牙钻,NSK手机",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "45fa1836-9d7c-49aa-9410-0e9440b8618a",
+      "standardName": "牙科高速手机",
+      "brand": "WH",
+      "spec": "Alegra TE-95 标准头",
+      "category": "设备配件",
+      "unit": "支",
+      "aliases": "高速手机,牙钻,WH手机,替代手机",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "70ae846a-230f-4770-a332-7332ebe1541e",
+      "standardName": "藻酸盐印模材料",
+      "brand": "贺利氏",
+      "spec": "454g/桶 通用型",
+      "category": "印模材料",
+      "unit": "桶",
+      "aliases": "印模材,藻酸盐,取模粉",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    },
+    {
+      "id": "cb2dc88f-df17-46da-a6b4-c087848f5cb7",
+      "standardName": "硅橡胶印模材料",
+      "brand": "3M",
+      "spec": "轻体重体套装",
+      "category": "印模材料",
+      "unit": "套",
+      "aliases": "硅橡胶,加聚型,3M印模材",
+      "createdAt": "2026-06-20T16:41:31.716Z",
+      "updatedAt": "2026-06-20T16:41:31.716Z"
+    }
+  ],
+  "inventories": [
+    {
+      "id": "702b2b3f-c2f7-4a1a-9ec9-f81d0ede303e",
+      "productId": "60bd7c17-7802-497b-9339-b77091ca2157",
+      "quantity": 25,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "44ab1193-c53a-4d97-9c18-c0ccc459046a",
+      "productId": "63b8a564-9ee3-4113-a9ae-3133e47ab1d2",
+      "quantity": 18,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "05404114-d748-48f3-aa09-dac14dcbfa99",
+      "productId": "6106da95-8307-4118-ab17-aeb16fc7ca0f",
+      "quantity": 0,
+      "expectedRestockDate": "2026-06-27T16:41:31.716Z",
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "6bec5e5b-d4ea-4e78-a0c5-dfcf0c3ebc8b",
+      "productId": "2cb38db4-f755-4d4e-83a2-9f23c5e3ff86",
+      "quantity": 12,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "eb7ea83a-4836-481e-bc2e-37a0e4e19abf",
+      "productId": "23d78601-3dd2-440e-a0eb-5b21b5ffbca5",
+      "quantity": 30,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "c3cadd0c-0926-4f25-a807-3391cd4b23c9",
+      "productId": "ffad9968-7164-436a-b502-2617cbc027ef",
+      "quantity": 40,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "90023c85-73cb-463b-8bce-22054fafefc8",
+      "productId": "ca130fdb-593c-4810-9629-a77c1aa31804",
+      "quantity": 5,
+      "expectedRestockDate": "2026-06-23T16:41:31.716Z",
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "ca449c32-eb71-4c72-95f7-1bdcdc972ff9",
+      "productId": "0ff9b95b-8474-4c49-a442-bebb23468800",
+      "quantity": 20,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "30675605-09a0-40c2-a582-ea27156fc8e1",
+      "productId": "e8d4c3ea-5740-4a38-a669-f48fecfa10e1",
+      "quantity": 0,
+      "expectedRestockDate": "2026-06-30T16:41:31.716Z",
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "8cdf0f4c-2909-47a4-8fd5-e74480fbe6a9",
+      "productId": "623bd128-b8be-4634-9403-26e0d36dd8dc",
+      "quantity": 15,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "1293cad9-e411-430e-a0e8-d4cce4ef9d55",
+      "productId": "30a5b06b-7ddf-4e63-aa6a-dc0a39722013",
+      "quantity": 8,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "0ab7b090-d55f-44de-ac68-d8b210a5abf3",
+      "productId": "26626387-abad-4e27-a3b8-0c235886d9aa",
+      "quantity": 200,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "0d45707e-0d8a-41bc-8f55-0d2b257414e5",
+      "productId": "d1f7b657-0064-4aa3-968b-1067ace0982b",
+      "quantity": 0,
+      "expectedRestockDate": "2026-07-04T16:41:31.716Z",
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "33348c03-8a57-40cf-a849-3d782435930b",
+      "productId": "45fa1836-9d7c-49aa-9410-0e9440b8618a",
+      "quantity": 6,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "e28182af-b72e-4b04-92de-e3a8f2d769e4",
+      "productId": "70ae846a-230f-4770-a332-7332ebe1541e",
+      "quantity": 35,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    },
+    {
+      "id": "e9c1ed88-3874-4fa8-9c2a-e332b79b0aab",
+      "productId": "cb2dc88f-df17-46da-a6b4-c087848f5cb7",
+      "quantity": 10,
+      "expectedRestockDate": null,
+      "createdAt": "2026-06-20T16:41:31.717Z",
+      "updatedAt": "2026-06-20T16:41:31.717Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "81834d96-e645-492d-ad83-b0589be307e7",
+      "clinicId": "8aa2c611-0f67-4099-afb7-20a54193d467",
+      "orderSource": "wechat",
+      "rawRequest": "3M树脂A2两支、麻醉针30G一盒、洁牙头五支",
+      "status": "draft",
+      "handledBy": null,
+      "customerNote": null,
+      "createdAt": "2026-06-20T16:41:31.718Z",
+      "updatedAt": "2026-06-20T16:41:31.718Z"
+    }
+  ],
+  "orderItems": [],
+  "deliveries": []
+}
